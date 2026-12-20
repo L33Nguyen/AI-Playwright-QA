@@ -1,0 +1,29 @@
+{
+  "name": "AI-Playwright-QA",
+  "version": "1.0.0",
+  "description": "AI-assisted QA workflow using GitHub Copilot and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/L33Nguyen/AI-Playwright-QA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/L33Nguyen/AI-Playwright-QA/issues"
+  },
+  "homepage": "https://github.com/L33Nguyen/AI-Playwright-QA#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
