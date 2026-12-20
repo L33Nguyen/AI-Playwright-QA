@@ -1,0 +1,141 @@
+[
+  {
+    "id": "SORT-001",
+    "requirementId": "REQ-SORT-001",
+    "title": "Sort products by current selling price from low to high",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The product list contains at least two products with a visible current selling price."
+    ],
+    "steps": [
+      "Locate the product sorting control.",
+      "Select the option that sorts prices from low to high.",
+      "Wait for the product results to update.",
+      "Record the current selling price of each displayed product.",
+      "Verify that each recorded price is equal to or greater than the preceding displayed price."
+    ],
+    "expectedResult": "The displayed product prices are ordered numerically from the lowest current selling price to the highest current selling price.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-002",
+    "requirementId": "REQ-SORT-002",
+    "title": "Sort products by current selling price from high to low",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The product list contains at least two products with a visible current selling price."
+    ],
+    "steps": [
+      "Locate the product sorting control.",
+      "Select the option that sorts prices from high to low.",
+      "Wait for the product results to update.",
+      "Record the current selling price of each displayed product.",
+      "Verify that each recorded price is equal to or less than the preceding displayed price."
+    ],
+    "expectedResult": "The displayed product prices are ordered numerically from the highest current selling price to the lowest current selling price.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-003",
+    "requirementId": "REQ-SORT-003",
+    "title": "Changing sorting direction preserves the current category",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The product list is fully loaded."
+    ],
+    "steps": [
+      "Record the category name and each displayed product name or identifier.",
+      "Change the sorting direction to low to high.",
+      "Wait for the product results to update.",
+      "Record the category name and each displayed product name or identifier.",
+      "Compare the two product lists.",
+      "Change the sorting direction to high to low.",
+      "Wait for the product results to update.",
+      "Record the category name and each displayed product name or identifier.",
+      "Compare this product list with the initially recorded product list."
+    ],
+    "expectedResult": "The category remains Dresses and the set of displayed products remains unchanged after each sorting direction change.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-004",
+    "requirementId": "REQ-SORT-004",
+    "title": "Switch from ascending to descending price sorting",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The product list contains at least two products with a visible current selling price.",
+      "The low-to-high sorting option is available."
+    ],
+    "steps": [
+      "Select low-to-high price sorting.",
+      "Wait for the product results to update.",
+      "Confirm that the displayed prices are in ascending order.",
+      "Select high-to-low price sorting.",
+      "Wait for the product results to update.",
+      "Confirm that the displayed prices are in descending order."
+    ],
+    "expectedResult": "The user can switch directly from low-to-high sorting to high-to-low sorting and the updated results are in descending price order.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-005",
+    "requirementId": "REQ-SORT-004",
+    "title": "Switch from descending to ascending price sorting",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The product list contains at least two products with a visible current selling price.",
+      "The high-to-low sorting option is available."
+    ],
+    "steps": [
+      "Select high-to-low price sorting.",
+      "Wait for the product results to update.",
+      "Confirm that the displayed prices are in descending order.",
+      "Select low-to-high price sorting.",
+      "Wait for the product results to update.",
+      "Confirm that the displayed prices are in ascending order."
+    ],
+    "expectedResult": "The user can switch directly from high-to-low sorting to low-to-high sorting and the updated results are in ascending price order.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-006",
+    "requirementId": "REQ-SORT-005",
+    "title": "Selected low-to-high sorting option remains visible",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The low-to-high sorting option is available."
+    ],
+    "steps": [
+      "Select low-to-high price sorting.",
+      "Wait for the product results to update.",
+      "Inspect the sorting control and confirm that low-to-high remains selected.",
+      "Repeat the result-update check once."
+    ],
+    "expectedResult": "The low-to-high sorting option is displayed as selected after the results update.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  },
+  {
+    "id": "SORT-007",
+    "requirementId": "REQ-SORT-005",
+    "title": "Selected high-to-low sorting option remains visible",
+    "preconditions": [
+      "The Dresses category page is open.",
+      "The high-to-low sorting option is available."
+    ],
+    "steps": [
+      "Select high-to-low price sorting.",
+      "Wait for the product results to update.",
+      "Inspect the sorting control and confirm that high-to-low remains selected.",
+      "Repeat the result-update check once."
+    ],
+    "expectedResult": "The high-to-low sorting option is displayed as selected after the results update.",
+    "automationCandidate": true,
+    "executionStatus": "Not Run"
+  }
+]
