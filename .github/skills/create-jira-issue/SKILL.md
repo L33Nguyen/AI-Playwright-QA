@@ -1,9 +1,10 @@
 ---
 name: create-jira-issue
-description: >
-  Create a Jira Task from a reviewed QA test case.
-  Use when publishing approved test cases to Jira.
-disable-model-invocation: true
+description: Create a Jira Task from a reviewed QA test case. Use when publishing approved test cases to Jira.
+disable-model-invocation: true 
+
+#Note: The above setting prevents the AI model from auto-invoking this skill; it only runs when a human explicitly triggers it with /create-jira-issue
+
 ---
 
 # Objective
